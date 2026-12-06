@@ -11,7 +11,7 @@ variable "app_version" {
 }
 
 /* variable "zone_id" {
-  default = "Z06143913AWT2Y6NPPAQL"
+  default = "Z09435422ANMJLB6I3Y9B"
 } */
 
 variable "domain_name" {
